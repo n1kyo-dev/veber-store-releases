@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="logo.png" width="112" alt="Veber Store logo">
+<img src="logo.png" width="112" alt="Veber Launcher logo">
 
-# Veber Store
+# Veber Launcher
 
 **Apps by Veber Studio, installed with one click.**
 
@@ -14,7 +14,7 @@
 
 <br>
 
-<img src="screenshot.png" width="860" alt="Veber Store on Windows">
+<img src="screenshot.png" width="860" alt="Veber Launcher on Windows">
 
 </div>
 
@@ -22,8 +22,9 @@
 
 - **One click** to install, open and uninstall apps
 - **Checked downloads:** files are verified with SHA-256 before they run
-- **Built-in updates:** the store tells you when a new version is out
+- **Built-in updates:** the launcher tells you when a new version is out
 - **App pages** with screenshots, version and changelog
+- **My programs:** add your own games and programs, start them from the launcher and see the time played (the list stays on your computer)
 - **Search**, an Installed tab, and animations you can turn off
 
 ## Apps
@@ -32,7 +33,7 @@
 | --- | :---: | :---: |
 | [Multi Roblox](https://github.com/n1kyo-dev/multi-roblox): several Roblox accounts at the same time | Yes | No |
 
-More apps are coming with new versions of the store.
+More apps are coming with new versions of the launcher.
 
 ## Install
 
@@ -43,7 +44,7 @@ More apps are coming with new versions of the store.
 
 The installer is not digitally signed, so Windows may say *"Windows protected your PC"*. Click **More info**, then **Run anyway**.
 
-No administrator rights are needed. To remove the store, use **Settings → Apps → Installed apps** in Windows.
+No administrator rights are needed. To remove the launcher, use **Settings → Apps → Installed apps** in Windows.
 
 ### Linux (x86_64)
 
@@ -57,10 +58,10 @@ To remove it, run `~/.local/share/veber-store-app/uninstall.sh`.
 
 ## Updates
 
-The store checks for a new version when it starts and then every hour. When there is one, click **Update now**.
+The launcher checks for a new version when it starts and then every hour. When there is one, click **Update now**.
 
 ## About
 
-Veber Store is made by [Veber Studio](https://veberdesign.pl/). It is not open source: this repository holds the downloads only. All rights reserved.
+Veber Launcher is made by [Veber Studio](https://veberdesign.pl/). It is not open source: this repository holds the downloads only. All rights reserved.
 
 The interface uses the [Syne](https://gitlab.com/bonjour-monde/fonderie/syne-typeface) font (SIL Open Font License). Multi Roblox is an independent project, not affiliated with Roblox Corporation.

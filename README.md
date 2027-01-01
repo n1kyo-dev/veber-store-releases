@@ -24,7 +24,7 @@
 - **Checked downloads:** files are verified with SHA-256 before they run
 - **Built-in updates:** the launcher tells you when a new version is out
 - **App pages** with screenshots, version and changelog
-- **My programs:** add your own games and programs, start them from the launcher and see the time played (the list stays on your computer)
+- **My programs:** add your own games and programs, start them from the launcher or from a desktop shortcut and see the time played (the list stays on your computer)
 - **Search**, an Installed tab, and animations you can turn off
 
 ## Apps
